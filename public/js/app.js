@@ -156,3 +156,35 @@ if(contactForm){
  const sections=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
  if("IntersectionObserver" in window){const activeObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));}}),{rootMargin:"-35% 0px -55% 0px"});sections.forEach(s=>activeObserver.observe(s));}
 })();
+
+/* Seven portal doors, case-study views and local portfolio guide */
+(function initWorldExperience(){
+ const gate=document.getElementById("worldGate");
+ const skip=document.getElementById("skipGate");
+ const enter=(target)=>{if(gate){gate.classList.add("gate-dismissed");gate.style.display="none";}const node=document.querySelector(target);if(node)node.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});};
+ if(gate){
+  gate.querySelectorAll("[data-door]").forEach(door=>door.addEventListener("click",event=>{event.preventDefault();door.classList.add("is-opening");const href=door.getAttribute("href");setTimeout(()=>enter(href),260);}));
+ }
+ if(skip)skip.addEventListener("click",()=>enter("#home"));
+ const modal=document.getElementById("caseModal");
+ const title=document.getElementById("caseTitle"),desc=document.getElementById("caseDescription"),stack=document.getElementById("caseStack"),links=document.getElementById("caseLinks");
+ const cases=[
+  {name:"ShopMart",desc:"A full-stack e-commerce application built to practise product browsing and shopping workflows. The project brings together a responsive storefront and backend-driven product data.",tags:["React","Node.js","MongoDB","REST APIs"],live:"https://e-commerce-web-application-1-yhf9.onrender.com",code:"https://github.com/sania28/E-Commerce-Web-Application"},
+  {name:"ReflectAI — Private Journal",desc:"A private journaling project exploring Firebase authentication and Firestore with an AI-assisted reflection workflow. AI provider availability may affect the reflection feature.",tags:["React","Firebase Auth","Firestore","Gemini API"],code:"https://github.com/sania28/reflectai-private-journal"},
+  {name:"Blog Platform",desc:"A full-stack blogging platform with a separate frontend and backend API, including blog and comment workflows.",tags:["JavaScript","Node.js","Express","MongoDB"],live:"https://blog-platform-frontend-kftg.onrender.com",code:"https://github.com/sania28/Blog-Platform-with-Comments"},
+  {name:"RecipeHub",desc:"A recipe discovery capstone focused on a responsive browsing experience and organising recipe content.",tags:["JavaScript","HTML","CSS"],live:"https://recipehub-capstone.onrender.com"},
+  {name:"Dynamic API Client",desc:"A JavaScript API client that fetches external data and renders interactive results in the browser.",tags:["JavaScript","REST API","DOM"],live:"https://dynamic-js-api-client.onrender.com",code:"https://github.com/sania28/dynamic-js-api-client"},
+  {name:"Wisdom Bot — Geeta Edition",desc:"A final-year group project concept using a conversational interface with a Spring Boot service and Mistral API integration.",tags:["React","Spring Boot","Mistral API"],code:"https://github.com/sania28"}
+ ];
+ function openCase(index){const item=cases[index];if(!item||!modal)return;title.textContent=item.name;desc.textContent=item.desc;stack.replaceChildren(...item.tags.map(t=>{const s=document.createElement("span");s.textContent=t;return s;}));links.replaceChildren(...[["Live demo",item.live],["Source code",item.code]].filter(x=>x[1]).map(([label,url])=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noreferrer";a.textContent=label+" ↗";return a;}));modal.classList.add("is-open");modal.setAttribute("aria-hidden","false");document.body.classList.add("modal-open");}
+ document.querySelectorAll(".mk-project-row").forEach((row,index)=>{row.classList.add("case-study-trigger");row.setAttribute("tabindex","0");row.setAttribute("role","button");row.setAttribute("aria-label","Open "+(cases[index]?.name||"project")+" case study");row.addEventListener("click",e=>{if(e.target.closest("a"))return;openCase(index);});row.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&!e.target.closest("a")){e.preventDefault();openCase(index);}});});
+ function closeCase(){if(!modal)return;modal.classList.remove("is-open");modal.setAttribute("aria-hidden","true");document.body.classList.remove("modal-open");}
+ modal?.querySelectorAll("[data-close-case]").forEach(el=>el.addEventListener("click",closeCase));document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCase();});
+ const panel=document.getElementById("assistantPanel"),launcher=document.getElementById("assistantLauncher"),close=document.getElementById("assistantClose"),form=document.getElementById("assistantForm"),input=document.getElementById("assistantInput"),messages=document.getElementById("assistantMessages");
+ const toggle=(open)=>{if(!panel||!launcher)return;panel.hidden=!open;launcher.setAttribute("aria-expanded",String(open));if(open)input?.focus();};
+ launcher?.addEventListener("click",()=>toggle(panel.hidden));close?.addEventListener("click",()=>toggle(false));
+ const answer=(q)=>{const s=q.toLowerCase();if(/project|work|built|app/.test(s))return "Sania has built ShopMart, TaskFlow, ReflectAI, Blog Platform, RecipeHub, Dynamic API Client and Wisdom Bot. Open the Projects section for case-study summaries and available live/code links.";if(/skill|tech|stack|language/.test(s))return "Her toolkit includes Java, Spring Boot, React, JavaScript, Python, Node.js, SQL, MongoDB, MySQL, REST APIs, Git, GitHub and Postman.";if(/experience|intern|journey|education|college/.test(s))return "Her experience includes Next Gen Software Hub, RabTech and Thiranex internships, alongside B.Tech Computer Science & Engineering studies at BCET under MAKAUT.";if(/contact|email|hire|connect|linkedin/.test(s))return "You can connect with Sania through LinkedIn or GitHub using the links in the Contact section. The contact form is also available there.";if(/about|who|sania/.test(s))return "Sania Mujtaba is a Computer Science & Engineering learner focused on full-stack development, practical projects and improving software through testing and iteration.";return "I can help you explore Sania's projects, skills, experience or contact details. Try asking about one of those topics.";};
+ function send(q){if(!q||!messages)return;const user=document.createElement("p");user.className="assistant-user";user.textContent=q;const bot=document.createElement("p");bot.className="assistant-bot";bot.textContent=answer(q);messages.append(user,bot);messages.scrollTop=messages.scrollHeight;}
+ form?.addEventListener("submit",e=>{e.preventDefault();send(input.value.trim());input.value="";});
+ document.querySelectorAll("[data-ask]").forEach(b=>b.addEventListener("click",()=>send(b.dataset.ask)));
+})();
