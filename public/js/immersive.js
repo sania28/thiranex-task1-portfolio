@@ -1,9 +1,7 @@
 /* Enhanced Skill Floor — gravity, ball-to-ball collisions, drag and throw. */
 (() => {
-  const original = document.getElementById("skillBubbleStage");
-  if (!original) return;
-  const stage = original.cloneNode(true);
-  original.replaceWith(stage);
+  const stage = document.getElementById("skillBubbleStage");
+  if (!stage) return;
   const bubbles = [...stage.querySelectorAll(".skill-bubble")];
   const filters = [...document.querySelectorAll(".skill-filter")];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
