@@ -72,16 +72,53 @@
       </div>
     </section>
 
-    <section class="section skills-section" id="skills">
+    <section class="section skills-section bubble-skills-section" id="skills">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">02 / TOOLKIT</span><span class="section-note">TECH I WORK WITH</span></div>
-        <div class="section-heading-row reveal"><h2 class="section-heading">My digital <span class="gradient-text">toolkit.</span></h2><p>Tools are just the beginning.<br>Curiosity does the heavy lifting.</p></div>
-        <div class="skill-grid">
-          <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-icon">✳</div><h3>Frontend</h3><p>Creating clean, responsive interfaces with a focus on usability and detail.</p><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span></div></article>
-          <article class="skill-card reveal"><span class="skill-number">02</span><div class="skill-icon">⌘</div><h3>Backend</h3><p>Building reliable application logic and RESTful services.</p><div class="skill-tags"><span>Java</span><span>Spring Boot</span><span>Node.js</span><span>Express</span></div></article>
-          <article class="skill-card reveal"><span class="skill-number">03</span><div class="skill-icon">◈</div><h3>Database</h3><p>Working with structured and document data to power useful products.</p><div class="skill-tags"><span>MongoDB</span><span>MySQL</span><span>SQLite</span><span>Firebase</span></div></article>
-          <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-icon">⌁</div><h3>Tools & workflow</h3><p>Building, testing, collaborating and shipping with confidence.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Postman</span><span>VS Code</span></div></article>
+        <div class="section-top reveal"><span class="section-index">02 / TOOLKIT</span><span class="section-note">EVERY SKILL, WITH ITS PROJECTS</span></div>
+        <div class="bubble-skills-heading reveal">
+          <h2 class="bubble-skills-title">Skills</h2>
+          <div class="bubble-skills-copy">
+            <p>Scroll and watch them bounce. Grab a bubble and throw it.</p>
+            <p>The bigger the bubble, the more I use it across my projects.</p>
+            <span class="bubble-skills-legend">Every skill, with its projects</span>
+          </div>
         </div>
+        <div class="skill-filters reveal" role="group" aria-label="Filter skills by category">
+          <button class="skill-filter active" type="button" data-filter="all"><i></i> All skills</button>
+          <button class="skill-filter" type="button" data-filter="frontend"><i></i> Frontend</button>
+          <button class="skill-filter" type="button" data-filter="backend"><i></i> Backend</button>
+          <button class="skill-filter" type="button" data-filter="database"><i></i> Database</button>
+          <button class="skill-filter" type="button" data-filter="language"><i></i> Languages</button>
+          <button class="skill-filter" type="button" data-filter="tools"><i></i> Tools & testing</button>
+        </div>
+        <div class="skill-bubble-stage" id="skillBubbleStage" aria-label="Animated skills bubbles">
+          <div class="skill-bubble-floor" aria-hidden="true"></div>
+          <button class="skill-bubble" type="button" data-skill="JavaScript" data-category="frontend language" data-size="1.18">JavaScript</button>
+          <button class="skill-bubble" type="button" data-skill="React" data-category="frontend" data-size="1.22">React</button>
+          <button class="skill-bubble" type="button" data-skill="Java" data-category="backend language" data-size="1.12">Java</button>
+          <button class="skill-bubble" type="button" data-skill="Spring Boot" data-category="backend" data-size="1.14">Spring Boot</button>
+          <button class="skill-bubble" type="button" data-skill="Python" data-category="language backend" data-size="1.18">Python</button>
+          <button class="skill-bubble" type="button" data-skill="HTML5" data-category="frontend" data-size=".94">HTML5</button>
+          <button class="skill-bubble" type="button" data-skill="CSS3" data-category="frontend" data-size=".94">CSS3</button>
+          <button class="skill-bubble" type="button" data-skill="Node.js" data-category="backend" data-size="1.02">Node.js</button>
+          <button class="skill-bubble" type="button" data-skill="Express" data-category="backend" data-size=".96">Express</button>
+          <button class="skill-bubble" type="button" data-skill="MongoDB" data-category="database" data-size="1.02">MongoDB</button>
+          <button class="skill-bubble" type="button" data-skill="MySQL" data-category="database" data-size=".94">MySQL</button>
+          <button class="skill-bubble" type="button" data-skill="SQLite" data-category="database" data-size=".84">SQLite</button>
+          <button class="skill-bubble" type="button" data-skill="Firebase" data-category="database backend" data-size=".88">Firebase</button>
+          <button class="skill-bubble" type="button" data-skill="REST APIs" data-category="backend" data-size=".98">REST APIs</button>
+          <button class="skill-bubble" type="button" data-skill="Git" data-category="tools" data-size=".88">Git</button>
+          <button class="skill-bubble" type="button" data-skill="GitHub" data-category="tools" data-size=".94">GitHub</button>
+          <button class="skill-bubble" type="button" data-skill="Postman" data-category="tools" data-size=".88">Postman</button>
+          <button class="skill-bubble" type="button" data-skill="VS Code" data-category="tools" data-size=".84">VS Code</button>
+          <button class="skill-bubble" type="button" data-skill="IntelliJ IDEA" data-category="tools" data-size=".82">IntelliJ IDEA</button>
+          <button class="skill-bubble" type="button" data-skill="SQL" data-category="database language" data-size=".92">SQL</button>
+          <button class="skill-bubble" type="button" data-skill="OOP" data-category="language" data-size=".82">OOP</button>
+          <button class="skill-bubble" type="button" data-skill="DSA" data-category="language" data-size=".84">DSA</button>
+          <button class="skill-bubble" type="button" data-skill="Responsive Design" data-category="frontend" data-size=".88">Responsive Design</button>
+          <button class="skill-bubble" type="button" data-skill="API Integration" data-category="backend" data-size=".9">API Integration</button>
+        </div>
+        <p class="bubble-mobile-hint">Drag a bubble to toss it around ✦</p>
       </div>
     </section>
 
