@@ -137,3 +137,22 @@ if(contactForm){
   resize();window.addEventListener("resize",resize,{passive:true});start();
   document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(raf);else start();});
 })();
+
+
+// Reference-inspired full-page interactions: typing intro and reading progress.
+(function initPortfolioPolish(){
+ const typed=document.getElementById("typedWord");
+ if(typed&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const words=["web experiences","full-stack apps","useful interfaces","creative projects"];
+  let wi=0,ci=words[0].length,del=true;
+  const step=()=>{const word=words[wi];ci+=del?-1:1;typed.textContent=word.slice(0,Math.max(0,ci));
+   let delay=del?45:85;if(ci<=0){del=false;wi=(wi+1)%words.length;delay=350}else if(ci>=words[wi].length){del=true;delay=1500}
+   window.setTimeout(step,delay);
+  };window.setTimeout(step,1800);
+ }
+ const bar=document.getElementById("readingProgress");
+ if(bar){const update=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+"%"};addEventListener("scroll",update,{passive:true});update();}
+ const links=[...document.querySelectorAll(".nav-links a[href^='#']")];
+ const sections=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+ if("IntersectionObserver" in window){const activeObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));}}),{rootMargin:"-35% 0px -55% 0px"});sections.forEach(s=>activeObserver.observe(s));}
+})();
