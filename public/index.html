@@ -1,96 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080711" />
-  <meta name="description" content="Sania Mujtaba — Full Stack Developer crafting thoughtful digital experiences." />
-  <title>Sania Mujtaba — Developer & Creative Builder</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Sania Mujtaba — Computer Science learner and full-stack developer building thoughtful web experiences.">
+  <title>Sania Mujtaba — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-  <div class="noise" aria-hidden="true"></div>
-  <canvas id="starfield" aria-hidden="true"></canvas>
+<body class="mokshit-inspired">
+  <div class="noise" aria-hidden="true"></div><canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="reading-progress" id="readingProgress"></div>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Sania Mujtaba home">sania<span>.</span></a>
+      <a class="brand" href="#home">sania<span>.</span></a>
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#projects">Projects</a>
-        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#achievements">Achievements</a><a class="nav-contact" href="#contact">Contact <span>↗</span></a>
       </div>
     </nav>
   </header>
-
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy reveal">
-        <div class="availability"><span class="pulse-dot"></span> OPEN TO OPPORTUNITIES</div>
-        <p class="hero-kicker">HELLO, I'M SANIA MUJTABA</p>
-        <h1>Turning ideas<br>into <span class="gradient-text">digital reality.</span></h1>
-        <p class="hero-description">I'm a developer who loves building thoughtful, useful and beautiful experiences for the web — from the first pixel to the final API.</p>
-        <div class="hero-cta">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button button-quiet" href="/resume.pdf" target="_blank" rel="noreferrer">View résumé <span>↓</span></a>
+  <main id="main-content">
+    <section class="mk-hero" id="home">
+      <div class="mk-hero-inner container">
+        <div class="mk-hero-copy reveal">
+          <div class="availability"><span class="pulse-dot"></span> OPEN TO INTERNSHIPS & ENTRY-LEVEL ROLES</div>
+          <p class="mk-eyebrow">COMPUTER SCIENCE · FULL-STACK DEVELOPMENT</p>
+          <h1>Hi, I'm <span class="mk-name">Sania Mujtaba.</span></h1>
+          <p class="mk-role">I build <span class="typed-word" id="typedWord">web experiences</span><span class="typing-caret">|</span></p>
+          <p class="mk-intro">I’m a Computer Science & Engineering learner who enjoys turning ideas into useful digital products — from responsive interfaces to APIs and database-backed applications.</p>
+          <div class="mk-hero-links"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-quiet" href="/resume.pdf" target="_blank" rel="noreferrer">View résumé ↓</a></div>
+          <div class="mk-social-line"><a href="https://github.com/sania28" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/sania-mujtaba-20806a394/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span>India · IST</span></div>
         </div>
-        <div class="hero-socials">
-          <a href="https://github.com/sania28" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <i></i>
-          <a href="https://www.linkedin.com/in/sania-mujtaba-20806a394/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-          <i></i><span class="location-label">Based in India · IST</span>
+        <div class="mk-hero-visual reveal">
+          <div class="mk-portrait-orbit orbit-a"></div><div class="mk-portrait-orbit orbit-b"></div>
+          <div class="mk-portrait-frame"><img src="https://cdn3d.iconscout.com/3d/premium/thumb/teenage-girl-presenting-right-side-3d-illustration-download-in-png-blend-fbx-gltf-file-formats--to-showing-gesture-pack-people-illustrations-6581860.png" alt="3D illustration of a girl presenting" loading="eager"></div>
+          <span class="mk-float-tag tag-code">&lt;/&gt; BUILD · TEST · IMPROVE</span><span class="mk-float-tag tag-hello">LET'S BUILD ✦</span>
+          <span class="mk-visual-caption">CURIOUS BY NATURE. BUILDER BY CHOICE.</span>
         </div>
       </div>
-
-      <div class="hero-art girl-hero reveal" aria-label="3D-style animated developer girl illustration">
-        <div class="girl-halo"></div>
-        <img class="girl-illustration" src="https://cdn3d.iconscout.com/3d/premium/thumb/teenage-girl-presenting-right-side-3d-illustration-download-in-png-blend-fbx-gltf-file-formats--to-showing-gesture-pack-people-illustrations-6581860.png" alt="3D girl in a purple outfit pointing towards the portfolio introduction" loading="eager" decoding="async">
-        <span class="girl-float-chip girl-chip-code">&lt;/&gt; CREATIVE DEVELOPER</span>
-        <span class="girl-float-chip girl-chip-note">LET'S BUILD ✦</span>
-      </div>
-      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      <a class="mk-scroll" href="#projects"><span></span> SCROLL TO EXPLORE</a>
     </section>
-
-    <section class="section about-section" id="about">
+    <section class="mk-section mk-featured" id="featured">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">01 / ABOUT</span><span class="section-note">A LITTLE ABOUT ME</span></div>
-        <div class="about-layout">
-          
-          <div class="about-content-wrap">
-          <div class="about-heading reveal"><p class="eyebrow">CURIOUS MIND. BUILDER'S HEART.</p><h2>I love making<br><span class="gradient-text">things work</span><br>beautifully.</h2></div>
-          <div class="about-body reveal">
-            <p class="lead">I'm Sania — a Computer Science & Engineering learner and aspiring full-stack developer with a passion for turning complex ideas into simple digital experiences.</p>
-            <p>I enjoy working across the stack: shaping responsive interfaces, building APIs, connecting databases and polishing the details that make a product feel right. Every project is a chance to learn something new and make something meaningful.</p>
-            <div class="about-facts">
-              <div><strong>01</strong><span>Frontend craft</span></div><div><strong>02</strong><span>Backend logic</span></div><div><strong>03</strong><span>Always learning</span></div>
-            </div>
-          </div>
-          </div>
+        <div class="mk-section-head reveal"><div><span class="mk-overline">01 / SELECTED WORK</span><h2>Things I've <em>made.</em></h2></div><a href="#projects" class="mk-text-link">All projects ↓</a></div>
+        <div class="mk-feature-grid">
+          <a class="mk-feature-card feature-large reveal" href="https://e-commerce-web-application-1-yhf9.onrender.com" target="_blank" rel="noreferrer"><div class="mk-feature-art art-shop"><span>SHOP<span class="accent">MART</span></span><small>01 — E-COMMERCE</small></div><div class="mk-feature-meta"><div><h3>ShopMart</h3><p>A full-stack shopping experience with product browsing and commerce workflows.</p></div><span>↗</span></div></a>
+          <a class="mk-feature-card reveal" href="https://taskflow-frontend-5qhi.onrender.com" target="_blank" rel="noreferrer"><div class="mk-feature-art art-task"><span class="task-symbol">✓</span><span>TASK<span class="accent">FLOW</span></span><small>02 — PRODUCTIVITY</small></div><div class="mk-feature-meta"><div><h3>TaskFlow</h3><p>A task management app focused on organising everyday work.</p></div><span>↗</span></div></a>
+          <a class="mk-feature-card reveal" href="https://github.com/sania28/reflectai-private-journal" target="_blank" rel="noreferrer"><div class="mk-feature-art art-reflect"><span>reflect<span class="accent">AI</span></span><small>03 — PRIVATE JOURNAL</small></div><div class="mk-feature-meta"><div><h3>ReflectAI</h3><p>A private journal concept with AI-assisted reflection and Firebase.</p></div><span>↗</span></div></a>
         </div>
       </div>
     </section>
-
-    <section class="section skills-section bubble-skills-section" id="skills">
+    <section class="mk-section mk-projects" id="projects">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">02 / TOOLKIT</span><span class="section-note">EVERY SKILL, WITH ITS PROJECTS</span></div>
-        <div class="bubble-skills-heading reveal">
-          <h2 class="bubble-skills-title">Skills</h2>
-          <div class="bubble-skills-copy">
-            <p>Scroll and watch them bounce. Grab a bubble and throw it.</p>
-            <p>The bigger the bubble, the more I use it across my projects.</p>
-            <span class="bubble-skills-legend">Every skill, with its projects</span>
-          </div>
+        <div class="mk-section-head reveal"><div><span class="mk-overline">02 / PROJECT LIBRARY</span><h2>Built to <em>learn & solve.</em></h2><p class="mk-section-desc">A few projects from my journey so far — each one helped me practise a new part of building software.</p></div><a class="mk-text-link" href="https://github.com/sania28" target="_blank" rel="noreferrer">View GitHub ↗</a></div>
+        <div class="mk-project-list">
+          <article class="mk-project-row reveal"><span class="mk-project-no">01</span><div><h3>ShopMart</h3><p>Full-stack e-commerce application with product browsing and commerce flows.</p><div class="mk-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div></div><div class="mk-project-actions"><a href="https://e-commerce-web-application-1-yhf9.onrender.com" target="_blank" rel="noreferrer">Live ↗</a><a href="https://github.com/sania28/E-Commerce-Web-Application" target="_blank" rel="noreferrer">Code ↗</a></div></article>
+          <article class="mk-project-row reveal"><span class="mk-project-no">02</span><div><h3>ReflectAI — Private Journal</h3><p>A private journaling application exploring AI-assisted reflection and Firebase services.</p><div class="mk-tags"><span>React</span><span>Firebase</span><span>Gemini API</span></div></div><div class="mk-project-actions"><a href="https://github.com/sania28/reflectai-private-journal" target="_blank" rel="noreferrer">Code ↗</a></div></article>
+          <article class="mk-project-row reveal"><span class="mk-project-no">03</span><div><h3>Blog Platform</h3><p>A full-stack blogging platform with a separate frontend and backend API.</p><div class="mk-tags"><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div></div><div class="mk-project-actions"><a href="https://blog-platform-frontend-kftg.onrender.com" target="_blank" rel="noreferrer">Live ↗</a><a href="https://github.com/sania28/Blog-Platform-with-Comments" target="_blank" rel="noreferrer">Code ↗</a></div></article>
+          <article class="mk-project-row reveal"><span class="mk-project-no">04</span><div><h3>RecipeHub</h3><p>A recipe discovery capstone with a responsive browsing experience.</p><div class="mk-tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div><div class="mk-project-actions"><a href="https://recipehub-capstone.onrender.com" target="_blank" rel="noreferrer">Live ↗</a></div></article>
+          <article class="mk-project-row reveal"><span class="mk-project-no">05</span><div><h3>Dynamic API Client</h3><p>A JavaScript client that works with API data and renders interactive results.</p><div class="mk-tags"><span>JavaScript</span><span>REST API</span><span>DOM</span></div></div><div class="mk-project-actions"><a href="https://dynamic-js-api-client.onrender.com" target="_blank" rel="noreferrer">Live ↗</a><a href="https://github.com/sania28/dynamic-js-api-client" target="_blank" rel="noreferrer">Code ↗</a></div></article>
+          <article class="mk-project-row reveal"><span class="mk-project-no">06</span><div><h3>Wisdom Bot — Geeta Edition</h3><p>A final-year group project concept using a conversational interface and an LLM API.</p><div class="mk-tags"><span>React</span><span>Spring Boot</span><span>Mistral API</span></div></div><div class="mk-project-actions"><a href="https://github.com/sania28" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
         </div>
-        <div class="skill-filters reveal" role="group" aria-label="Filter skills by category">
-          <button class="skill-filter active" type="button" data-filter="all"><i></i> All skills</button>
-          <button class="skill-filter" type="button" data-filter="frontend"><i></i> Frontend</button>
-          <button class="skill-filter" type="button" data-filter="backend"><i></i> Backend</button>
-          <button class="skill-filter" type="button" data-filter="database"><i></i> Database</button>
-          <button class="skill-filter" type="button" data-filter="language"><i></i> Languages</button>
-          <button class="skill-filter" type="button" data-filter="tools"><i></i> Tools & testing</button>
+      </div>
+    </section>
+    <section class="mk-section mk-experience" id="experience">
+      <div class="container">
+        <div class="mk-section-head reveal"><div><span class="mk-overline">03 / MY JOURNEY</span><h2>Learning by <em>building.</em></h2></div><p class="mk-section-desc">Hands-on experience, academic foundations and steady progress.</p></div>
+        <div class="mk-timeline">
+          <article class="mk-timeline-item reveal"><time>2026 · DEC</time><div><span class="mk-timeline-type">INTERNSHIP</span><h3>MERN Stack Development Intern</h3><h4>Next Gen Software Hub</h4><p>Worked through a structured 12-week MERN development programme, building task management features, Express APIs and JWT-based authentication.</p></div></article>
+          <article class="mk-timeline-item reveal"><time>2026 · SEP–OCT</time><div><span class="mk-timeline-type">INTERNSHIP</span><h3>Web Development Intern</h3><h4>RabTech</h4><p>Built practical JavaScript and web projects, including API-driven interfaces and a recipe application.</p></div></article>
+          <article class="mk-timeline-item reveal"><time>2026 · AUG–SEP</time><div><span class="mk-timeline-type">INTERNSHIP</span><h3>Full Stack Development Intern</h3><h4>Thiranex</h4><p>Worked on portfolio and full-stack web development tasks, with hands-on practice in frontend and backend workflows.</p></div></article>
+          <article class="mk-timeline-item reveal"><time>2022–2026</time><div><span class="mk-timeline-type">EDUCATION</span><h3>B.Tech — Computer Science & Engineering</h3><h4>Bengal College of Engineering & Technology · MAKAUT</h4><p>Studied computer science fundamentals and developed academic and personal projects alongside coursework.</p></div></article>
         </div>
+      </div>
+    </section>
+    <section class="mk-section mk-skills" id="skills">
+      <div class="container">
+        <div class="mk-section-head reveal"><div><span class="mk-overline">04 / TOOLKIT</span><h2>Skills that <em>move.</em></h2></div><p class="mk-section-desc">Scroll and they bounce. Grab one and throw it.<br>The bigger the bubble, the more I use it.</p></div>
+        <div class="skill-filters reveal" role="group" aria-label="Filter skills"><button class="skill-filter active" data-filter="all" type="button"><i></i> All skills</button><button class="skill-filter" data-filter="frontend" type="button"><i></i> Frontend</button><button class="skill-filter" data-filter="backend" type="button"><i></i> Backend</button><button class="skill-filter" data-filter="database" type="button"><i></i> Database</button><button class="skill-filter" data-filter="language" type="button"><i></i> Languages</button><button class="skill-filter" data-filter="tools" type="button"><i></i> Tools & testing</button></div>
         <div class="skill-bubble-stage" id="skillBubbleStage" aria-label="Animated skills bubbles">
           <div class="skill-bubble-floor" aria-hidden="true"></div>
           <button class="skill-bubble" type="button" data-skill="JavaScript" data-category="frontend language" data-size="1.18">JavaScript</button>
@@ -121,46 +110,36 @@
         <p class="bubble-mobile-hint">Drag a bubble to toss it around ✦</p>
       </div>
     </section>
-
-    <section class="section journey-section" id="experience">
+    <section class="mk-section mk-about" id="about">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">03 / THE JOURNEY</span><span class="section-note">LEARNING BY DOING</span></div>
-        <div class="section-heading-row reveal"><h2 class="section-heading">A path of <span class="gradient-text">progress.</span></h2><p>Small steps, real projects<br>and continuous growth.</p></div>
-        <div class="timeline">
-          <article class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">INTERNSHIP</span><h3>Full Stack Development Intern</h3><p class="timeline-place">Thiranex · Remote / Project-based</p><p>Worked on practical web development tasks, building responsive interfaces and full-stack project features.</p></div></article>
-          <article class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">INTERNSHIP</span><h3>Web Development Intern</h3><p class="timeline-place">RabTech · Remote</p><p>Strengthened JavaScript, DOM manipulation, API integration and responsive dashboard development through hands-on tasks.</p></div></article>
-          <article class="timeline-item reveal"><div class="timeline-date">2022 — 2026</div><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-type">EDUCATION</span><h3>B.Tech — Computer Science & Engineering</h3><p class="timeline-place">Bengal College of Engineering & Technology · MAKAUT</p><p>Building a foundation in computer science while exploring software development through academic and personal projects.</p></div></article>
+        <div class="mk-section-head reveal"><div><span class="mk-overline">05 / A LITTLE ABOUT ME</span><h2>Curious mind.<br><em>Builder's heart.</em></h2></div><p class="mk-section-desc">I like understanding how things work — then making something useful with what I've learned.</p></div>
+        <div class="mk-about-grid">
+          <div class="mk-about-main reveal"><p class="mk-quote">“I enjoy taking an idea from a rough sketch to a working product.”</p><p>I'm Sania, a Computer Science & Engineering learner focused on full-stack web development. I enjoy creating responsive user interfaces, connecting APIs, working with databases and improving applications through testing and iteration.</p><p>My learning style is hands-on: understand a concept, build with it, test what breaks, and improve it. I’m currently strengthening my Java, Spring Boot, React and problem-solving foundations.</p></div>
+          <div class="mk-about-side reveal"><div class="mk-fact"><span>01</span><div><b>Build</b><small>Learn by making real projects</small></div></div><div class="mk-fact"><span>02</span><div><b>Improve</b><small>Test, debug and refine details</small></div></div><div class="mk-fact"><span>03</span><div><b>Explore</b><small>Keep learning new technologies</small></div></div></div>
         </div>
       </div>
     </section>
-
-    <section class="section projects-section" id="projects">
+    <section class="mk-section mk-achievements" id="achievements">
       <div class="container">
-        <div class="section-top reveal"><span class="section-index">04 / SELECTED WORK</span><span class="section-note">THINGS I'VE BUILT</span></div>
-        <div class="section-heading-row reveal"><h2 class="section-heading">Made with <span class="gradient-text">purpose.</span></h2><p>A selection of experiments,<br>ideas and shipped projects.</p></div>
-        <div class="projects-grid" id="projectsGrid">
-          <article class="project-card project-featured"><div class="project-visual visual-shop"><span class="visual-orbit"></span><span class="visual-word">SHOP<span> MART</span></span><span class="visual-caption">COMMERCE / 01</span></div><div class="project-info"><div class="project-meta"><span>FULL STACK</span><span>01</span></div><h3>ShopMart</h3><p>A modern MERN e-commerce experience with product browsing and an admin workflow.</p><div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div><div class="project-actions"><a href="https://github.com/sania28/E-Commerce-Web-Application" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://e-commerce-web-application-1-yhf9.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
-          <article class="project-card"><div class="project-visual visual-reflect"><span class="reflect-sun"></span><span class="visual-word">reflect<span>ai</span></span><span class="visual-caption">JOURNAL / 02</span></div><div class="project-info"><div class="project-meta"><span>AI / WEB APP</span><span>02</span></div><h3>ReflectAI</h3><p>A private reflection journal with AI-powered insights and Firebase services.</p><div class="project-tags"><span>Gemini</span><span>Firebase</span><span>React</span></div><div class="project-actions"><a href="https://github.com/sania28/reflectai-private-journal" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></article>
-          <article class="project-card"><div class="project-visual visual-recipe"><span class="recipe-plate"></span><span class="visual-word">Recipe<span>Hub</span></span><span class="visual-caption">DISCOVERY / 03</span></div><div class="project-info"><div class="project-meta"><span>WEB APP</span><span>03</span></div><h3>RecipeHub</h3><p>A recipe discovery capstone with a responsive interface and a clean browsing experience.</p><div class="project-tags"><span>JavaScript</span><span>CSS</span><span>Web</span></div><div class="project-actions"><a href="https://recipehub-capstone.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
-          <article class="project-card"><div class="project-visual visual-blog"><span class="blog-lines"></span><span class="visual-word">Blog<span>Nest</span></span><span class="visual-caption">CONTENT / 04</span></div><div class="project-info"><div class="project-meta"><span>FULL STACK</span><span>04</span></div><h3>Blog Platform</h3><p>A blogging platform with a dedicated frontend and backend API.</p><div class="project-tags"><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div><div class="project-actions"><a href="https://github.com/sania28/Blog-Platform-with-Comments" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://blog-platform-frontend-kftg.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
-          <article class="project-card"><div class="project-visual visual-task"><span class="task-check">✓</span><span class="visual-word">Task<span>Flow</span></span><span class="visual-caption">PRODUCTIVITY / 05</span></div><div class="project-info"><div class="project-meta"><span>WEB APP</span><span>05</span></div><h3>TaskFlow</h3><p>A task management interface designed to keep everyday work organised.</p><div class="project-tags"><span>React</span><span>JavaScript</span><span>CSS</span></div><div class="project-actions"><a href="https://taskflow-frontend-5qhi.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
-          <article class="project-card"><div class="project-visual visual-api"><span class="api-brackets">{ }</span><span class="visual-word">API<span>Client</span></span><span class="visual-caption">JAVASCRIPT / 06</span></div><div class="project-info"><div class="project-meta"><span>FRONTEND</span><span>06</span></div><h3>Dynamic API Client</h3><p>A dynamic JavaScript client demonstrating API requests and interactive data rendering.</p><div class="project-tags"><span>JavaScript</span><span>REST API</span><span>DOM</span></div><div class="project-actions"><a href="https://github.com/sania28/dynamic-js-api-client" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://dynamic-js-api-client.onrender.com" target="_blank" rel="noreferrer">Live demo ↗</a></div></div></article>
+        <div class="mk-section-head reveal"><div><span class="mk-overline">06 / MILESTONES</span><h2>Proof of <em>progress.</em></h2></div><p class="mk-section-desc">A few learning milestones and credentials from my development journey.</p></div>
+        <div class="mk-achievement-grid">
+          <article class="mk-achievement reveal"><span>01 / INTERNSHIP</span><h3>Thiranex</h3><p>Full Stack Development Internship</p><small>Aug–Sep 2026</small></article>
+          <article class="mk-achievement reveal"><span>02 / INTERNSHIP</span><h3>RabTech</h3><p>Web Development Internship</p><small>Sep–Oct 2026</small></article>
+          <article class="mk-achievement reveal"><span>03 / INTERNSHIP</span><h3>Next Gen Software Hub</h3><p>MERN Stack Development Programme</p><small>Completed Dec 2026</small></article>
+          <article class="mk-achievement reveal"><span>04 / PROJECT</span><h3>Full-stack portfolio</h3><p>Designed, built and deployed a personal portfolio with a contact API.</p><small>Render · GitHub</small></article>
         </div>
       </div>
     </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-wrap">
-        <div class="section-top reveal"><span class="section-index">05 / GET IN TOUCH</span><span class="section-note">HAVE A GOOD ONE IN MIND?</span></div>
-        <div class="contact-layout">
-          <div class="contact-copy reveal"><p class="eyebrow">LET'S CREATE SOMETHING</p><h2>Have an idea?<br><span class="gradient-text">Let's talk.</span></h2><p>I'm open to entry-level opportunities, internships and collaborations. If you have something interesting in mind, I'd love to hear about it.</p><a class="email-link" href="https://github.com/sania28" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div>
+    <section class="mk-contact" id="contact">
+      <div class="container">
+        <div class="mk-section-head reveal"><div><span class="mk-overline">07 / CONTACT</span><h2>Have a role or idea?<br><em>Let's talk.</em></h2></div><p class="mk-section-desc">Open to internships, entry-level opportunities and collaborations across India.</p></div>
+        <div class="mk-contact-grid">
+          <div class="mk-contact-info reveal"><p>I'd love to hear about the work you're doing. Send a message and I'll get back to you.</p><a href="https://www.linkedin.com/in/sania-mujtaba-20806a394/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a><a href="https://github.com/sania28" target="_blank" rel="noreferrer">Explore my GitHub ↗</a><a href="mailto:sania.mujtaba.dev@gmail.com">Email me ↗</a></div>
           <form class="contact-form reveal" id="contactForm"><label for="name">YOUR NAME</label><input id="name" name="name" type="text" placeholder="What should I call you?" required><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="message">YOUR MESSAGE</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it..." required></textarea><button class="button button-primary" type="submit">Send message <span>↗</span></button><p id="formStatus" class="form-status" role="status"></p></form>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">sania<span>.</span></a><p>Designed with curiosity. Built with code.</p><span>© 2026 SANIA MUJTABA</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div></footer>
+  <footer class="footer mk-footer"><div class="container footer-inner"><a class="brand" href="#home">sania<span>.</span></a><p>Made with curiosity and code.</p><span>© 2026 SANIA MUJTABA</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div></footer>
   <script src="/js/app.js"></script>
-</body>
-</html>
+</body></html>
