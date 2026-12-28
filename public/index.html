@@ -12,6 +12,27 @@
 <body class="mokshit-inspired">
   <div class="noise" aria-hidden="true"></div><canvas id="starfield" aria-hidden="true"></canvas>
   <div class="reading-progress" id="readingProgress"></div>
+
+  <section class="world-gate" id="worldGate" aria-label="Explore portfolio sections">
+    <div class="gate-grain" aria-hidden="true"></div>
+    <div class="gate-topline"><a class="gate-brand" href="#worldGate">sania<span>.</span></a><span>AN INTERACTIVE PORTFOLIO · 2026</span><button class="gate-skip" id="skipGate" type="button">Skip intro ↗</button></div>
+    <div class="gate-content">
+      <p class="gate-kicker">WELCOME TO MY WORLD</p>
+      <h1>Every door opens<br><em>a new possibility.</em></h1>
+      <p class="gate-subtitle">Choose a portal to explore my work, journey and ideas.</p>
+      <div class="door-grid">
+        <a class="portal-door door-work" href="#projects" data-door="01"><span class="door-number">01</span><span class="door-symbol">✳</span><b>My Work</b><small>PROJECTS & CASE STUDIES</small><i>↗</i></a>
+        <a class="portal-door door-journey" href="#experience" data-door="02"><span class="door-number">02</span><span class="door-symbol">⌁</span><b>My Journey</b><small>EXPERIENCE & EDUCATION</small><i>↗</i></a>
+        <a class="portal-door door-skills" href="#skills" data-door="03"><span class="door-number">03</span><span class="door-symbol">✺</span><b>My Skills</b><small>TOOLS & TECHNOLOGIES</small><i>↗</i></a>
+        <a class="portal-door door-about" href="#about" data-door="04"><span class="door-number">04</span><span class="door-symbol">◉</span><b>About Me</b><small>THE PERSON BEHIND THE CODE</small><i>↗</i></a>
+        <a class="portal-door door-milestones" href="#achievements" data-door="05"><span class="door-number">05</span><span class="door-symbol">✧</span><b>Milestones</b><small>LEARNING & ACHIEVEMENTS</small><i>↗</i></a>
+        <a class="portal-door door-contact" href="#contact" data-door="06"><span class="door-number">06</span><span class="door-symbol">↗</span><b>Contact</b><small>LET'S CONNECT</small><i>↗</i></a>
+        <a class="portal-door door-profile" href="#home" data-door="07"><span class="door-number">07</span><span class="door-symbol">⌘</span><b>My Profile</b><small>INTRODUCTION & LINKS</small><i>↗</i></a>
+      </div>
+    </div>
+    <div class="gate-bottom"><span>SCROLL LESS. EXPLORE MORE.</span><span>DESIGNED & BUILT BY SANIA MUJTABA</span><span>01 — 07</span></div>
+  </section>
+
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home">sania<span>.</span></a>
@@ -140,6 +161,20 @@
       </div>
     </section>
   </main>
+
+  <div class="case-modal" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+    <div class="case-backdrop" data-close-case></div><article class="case-panel"><button class="case-close" type="button" data-close-case aria-label="Close case study">×</button><span class="mk-overline" id="caseEyebrow">PROJECT CASE STUDY</span><h2 id="caseTitle">Project title</h2><p id="caseDescription"></p><div class="case-stack" id="caseStack"></div><div class="case-links" id="caseLinks"></div></article>
+  </div>
+  <aside class="sania-assistant" id="saniaAssistant">
+    <button class="assistant-launcher" id="assistantLauncher" type="button" aria-expanded="false" aria-controls="assistantPanel"><span class="assistant-spark">✦</span><span>Ask Sania AI</span><i>↗</i></button>
+    <section class="assistant-panel" id="assistantPanel" hidden>
+      <div class="assistant-head"><div><span class="assistant-status"></span><b>Sania's Portfolio Guide</b><small>Here to help you explore</small></div><button id="assistantClose" type="button" aria-label="Close assistant">×</button></div>
+      <div class="assistant-messages" id="assistantMessages"><p class="assistant-bot">Hi! I'm the portfolio guide. Ask me about projects, skills, experience or how to contact Sania.</p></div>
+      <form id="assistantForm" class="assistant-form"><input id="assistantInput" aria-label="Ask a question" placeholder="Ask about my work..." autocomplete="off" required><button type="submit" aria-label="Send question">↑</button></form>
+      <div class="assistant-prompts"><button type="button" data-ask="Tell me about Sania's projects">Projects</button><button type="button" data-ask="What technologies does Sania use?">Tech stack</button><button type="button" data-ask="How can I contact Sania?">Contact</button></div>
+    </section>
+  </aside>
+
   <footer class="footer mk-footer"><div class="container footer-inner"><a class="brand" href="#home">sania<span>.</span></a><p>Made with curiosity and code.</p><span>© 2026 SANIA MUJTABA</span><a href="#home" class="back-top">BACK TO TOP ↑</a></div></footer>
   <script src="/js/app.js"></script>
 </body></html>
